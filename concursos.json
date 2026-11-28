@@ -101,6 +101,34 @@
     },
     {
         "regiao": "SÃO PAULO",
+        "titulo": "Prefeitura de Jandira",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1380-vagas-e-salarios-de-ate-12-mil",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "1.380 vagas até R$ 12.213,03 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
+        "periodo_inscricao": "04\/01\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL DE CONCURSO PÚBLICO Nº 1\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "EDITAL DE CONCURSO PÚBLICO Nº 2\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "EDITAL DE CONCURSO PÚBLICO Nº 3\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "EDITAL DE CONCURSO PÚBLICO Nº 4\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "SÃO PAULO",
         "titulo": "Prefeitura de Leme",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-leme-sp-abre-concurso-publico-com-salarios-de-ate-13359",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
@@ -320,6 +348,30 @@
         ]
     },
     {
+        "regiao": "SANTA CATARINA",
+        "titulo": "Câmara de São Francisco do Sul",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "17 vagas até R$ 10.924,72 Vários Cargos Fundamental \/ Médio \/ Superior",
+        "periodo_inscricao": "07\/12\/2026",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 001\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "EDITAL RETIFICADO Nº 001\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "ERRATA Nº 01",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
         "regiao": "GOIÁS",
         "titulo": "Prefeitura de Aparecida de Goiânia",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-aparecida-de-goiania-go-abre-concurso-publico-com-vagas-na-area-da-educacao",
@@ -379,6 +431,22 @@
         "link_edital": [
             {
                 "titulo": "EDITAL Nº 001",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "PARÁ",
+        "titulo": "Prefeitura de Marabá",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-maraba-pa-abre-concurso-publico-para-guarda-municipal",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "60 vagas + 67 vagas CR até R$ 2.076,40 Guarda Municipal Ensino Médio",
+        "periodo_inscricao": "28\/12\/2026",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 01\/2026",
                 "url": "javascript:void(0);"
             }
         ]
@@ -455,6 +523,22 @@
         "link_edital": [
             {
                 "titulo": "EDITAL Nº 001\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "MARANHÃO",
+        "titulo": "SEAD - Secretaria de Estado da Administração",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/sead-ma-abre-concurso-publico-com-salarios-de-ate-14950",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "2317 vagas até R$ 14.950,78 Vários Cargos Médio \/ Técnico \/ Superior",
+        "periodo_inscricao": "26\/01\/2027 a 29\/01\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 01\/2026",
                 "url": "javascript:void(0);"
             }
         ]
