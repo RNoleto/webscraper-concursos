@@ -1,6 +1,30 @@
 [
     {
         "regiao": "NACIONAL",
+        "titulo": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "27279 vagas até R$ 4.370,00 Recenseador Fundamental",
+        "periodo_inscricao": "Prorrogado até 30\/11\/2026",
+        "situacao": "Aberto",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL RETIFICADO Nº 03\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "RETIFICAÇÃO DO EDITAL DE PROCESSO SELETIVO SIMPLIFICADO DO IBGE Nº 3\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "PRORROGAÇÃO DO PRAZO DAS INSCRIÇÕES",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "NACIONAL",
         "titulo": "Ministério da Saúde",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
@@ -483,30 +507,6 @@
             },
             {
                 "titulo": "ANEXO 03 INFORMAÇÕES DO CARGO",
-                "url": "javascript:void(0);"
-            }
-        ]
-    },
-    {
-        "regiao": "BAHIA",
-        "titulo": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
-        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "27279 vagas até R$ 4.370,00 Recenseador Fundamental",
-        "periodo_inscricao": "Prorrogado até 30\/11\/2026",
-        "situacao": "Aberto",
-        "link_apostila": [],
-        "link_edital": [
-            {
-                "titulo": "EDITAL RETIFICADO Nº 03\/2026",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "RETIFICAÇÃO DO EDITAL DE PROCESSO SELETIVO SIMPLIFICADO DO IBGE Nº 3\/2026",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "PRORROGAÇÃO DO PRAZO DAS INSCRIÇÕES",
                 "url": "javascript:void(0);"
             }
         ]
