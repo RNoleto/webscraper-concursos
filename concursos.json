@@ -6,7 +6,7 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "27279 vagas até R$ 4.370,00 Recenseador Fundamental",
         "periodo_inscricao": "Prorrogado até 30\/11\/2026",
-        "situacao": "Aberto",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
@@ -158,7 +158,7 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "29 vagas até R$ 13.359,44 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
         "periodo_inscricao": "30\/11\/2026",
-        "situacao": "Inscrição não iniciada",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
@@ -414,15 +414,19 @@
     {
         "regiao": "MATO GROSSO DO SUL",
         "titulo": "UFMS - Fundação Universidade Federal de Mato Grosso do Sul",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/ufms-abre-concurso-publico-para-cargos-tecnico-administrativos-em-educacao",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/ufms-ms-abre-concurso-publico-para-tecnicos-administrativos-em-educacao-com-vagas-em-varias-cidades",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "154 vagas até R$ 5.215,39 Vários Cargos Médio \/ Técnico \/ Superior",
+        "resumo": "154 vagas até R$ 5.215,39 Vários Cargos Médio \/ Superior",
         "periodo_inscricao": "04\/12\/2026",
         "situacao": "Inscrição não iniciada",
         "link_apostila": [],
         "link_edital": [
             {
-                "titulo": "EDITAL PROGEP\/UFMS Nº 152",
+                "titulo": "RETIFICAÇÃO DO EDITAL Nº 152",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "EDITAL RETIFICADO Nº 152",
                 "url": "javascript:void(0);"
             }
         ]
@@ -434,7 +438,7 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "26 vagas até R$ 11.629,67 Vários Cargos Médio \/ Superior",
         "periodo_inscricao": "30\/11\/2026",
-        "situacao": "Inscrição não iniciada",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
