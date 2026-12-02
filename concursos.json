@@ -1,30 +1,6 @@
 [
     {
         "regiao": "NACIONAL",
-        "titulo": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
-        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "27279 vagas até R$ 4.370,00 Recenseador Fundamental",
-        "periodo_inscricao": "Prorrogado até 30\/11\/2026",
-        "situacao": "Fechado",
-        "link_apostila": [],
-        "link_edital": [
-            {
-                "titulo": "EDITAL RETIFICADO Nº 03\/2026",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "RETIFICAÇÃO DO EDITAL DE PROCESSO SELETIVO SIMPLIFICADO DO IBGE Nº 3\/2026",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "PRORROGAÇÃO DO PRAZO DAS INSCRIÇÕES",
-                "url": "javascript:void(0);"
-            }
-        ]
-    },
-    {
-        "regiao": "NACIONAL",
         "titulo": "Ministério da Saúde",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
@@ -62,15 +38,15 @@
     {
         "regiao": "SÃO PAULO",
         "titulo": "PM - Polícia Militar do Estado de São Paulo",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/policia-militar-sp-abre-2000-vagas-para-aluno-soldado",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "2.000 vagas até R$ 5.482,21 Aluno-Soldado PMEnsino Médio",
-        "periodo_inscricao": "22\/12\/2026",
-        "situacao": "Inscrição não iniciada",
+        "resumo": "2000 vagas até R$ 5.482,51 Aluno-Soldado PMEnsino Médio",
+        "periodo_inscricao": "Prorrogado até 07\/01\/2027",
+        "situacao": "Aberto",
         "link_apostila": [],
         "link_edital": [
             {
-                "titulo": "EDITAL DP-4\/321\/26",
+                "titulo": "EDITAL DE CONCURSO PÚBLICO Nº DP-4\/321\/26",
                 "url": "javascript:void(0);"
             }
         ]
@@ -153,22 +129,6 @@
     },
     {
         "regiao": "SÃO PAULO",
-        "titulo": "Prefeitura de Leme",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-leme-sp-abre-concurso-publico-com-salarios-de-ate-13359",
-        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "29 vagas até R$ 13.359,44 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
-        "periodo_inscricao": "30\/11\/2026",
-        "situacao": "Fechado",
-        "link_apostila": [],
-        "link_edital": [
-            {
-                "titulo": "EDITAL Nº 02\/2026",
-                "url": "javascript:void(0);"
-            }
-        ]
-    },
-    {
-        "regiao": "SÃO PAULO",
         "titulo": "SETEC - Serviços Técnicos Gerais de Campinas",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/setec-campinas-sp-abre-concurso-publico-com-salarios-de-ate-10428",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
@@ -227,6 +187,22 @@
             },
             {
                 "titulo": "RETIFICAÇÃO DO EDITAL DE ABERTURA",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "RIO DE JANEIRO",
+        "titulo": "CMTC - Companhia Municipal de Transportes Coletivos",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "100 vagas até R$ 3.592,09 Motorista Fundamental",
+        "periodo_inscricao": "05\/12\/2026",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 026\/2026",
                 "url": "javascript:void(0);"
             }
         ]
@@ -427,22 +403,6 @@
             },
             {
                 "titulo": "EDITAL RETIFICADO Nº 152",
-                "url": "javascript:void(0);"
-            }
-        ]
-    },
-    {
-        "regiao": "MATO GROSSO",
-        "titulo": "Câmara de Cuiabá",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/camara-de-cuiaba-mt-abre-concurso-publico-com-salarios-de-ate-11629",
-        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "26 vagas até R$ 11.629,67 Vários Cargos Médio \/ Superior",
-        "periodo_inscricao": "30\/11\/2026",
-        "situacao": "Fechado",
-        "link_apostila": [],
-        "link_edital": [
-            {
-                "titulo": "EDITAL Nº 001\/2026",
                 "url": "javascript:void(0);"
             }
         ]
