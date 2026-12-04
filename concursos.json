@@ -37,6 +37,54 @@
     },
     {
         "regiao": "SÃO PAULO",
+        "titulo": "Coren - Conselho Regional de Enfermagem de São Paulo",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/coren-sp-abre-concurso-com-76-vagas-e-salarios-de-ate-10692",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "76 vagas até R$ 10.692,00 Vários Cargos Médio \/ Superior",
+        "periodo_inscricao": "11\/01\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 1",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "SÃO PAULO",
+        "titulo": "Município da Estância Balneária de Praia Grande",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-praia-grande-sp-abre-concurso-publico-para-professores",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "23 vagas até R$ 6.573,49 Professor Adjunto I, Professor IIISuperior",
+        "periodo_inscricao": "10\/12\/2026",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL DE ABERTURA DE CONCURSO P\/BLICO Nº 003\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "SÃO PAULO",
+        "titulo": "Município da Estância Balneária de Praia Grande",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-praia-grande-sp-abre-concurso-publico-para-diversos-cargos",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "33 vagas até R$ 25.000,00 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
+        "periodo_inscricao": "21\/12\/2026",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL DE ABERTURA DE CONCURSO P\/BLICO Nº 004\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "SÃO PAULO",
         "titulo": "PM - Polícia Militar do Estado de São Paulo",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/pm-sp-edital-de-concurso-publico-oferece-2000-vagas-para-aluno-soldado",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
@@ -134,7 +182,7 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "39 vagas até R$ 10.428,05 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
         "periodo_inscricao": "04\/12\/2026",
-        "situacao": "Inscrição não iniciada",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
@@ -252,6 +300,22 @@
         ]
     },
     {
+        "regiao": "RIO DE JANEIRO",
+        "titulo": "Prefeitura de São João de Meriti",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-sao-joao-de-meriti-rj-abre-concurso-publico-para-professores",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "649 vagas até R$ 3.078,38 Professor I, Professor II, Professor II - Mediador Médio \/ Superior",
+        "periodo_inscricao": "20\/12\/2026",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL NO 01\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
         "regiao": "MINAS GERAIS",
         "titulo": "Hospital Municipal Dr. Gil Alves",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/hospital-municipal-dr-gil-alves-mg-abre-concurso-com-salarios-de-ate-7950",
@@ -279,38 +343,6 @@
         "link_edital": [
             {
                 "titulo": "EDITAL DRH\/CRS Nº 11",
-                "url": "javascript:void(0);"
-            }
-        ]
-    },
-    {
-        "regiao": "MINAS GERAIS",
-        "titulo": "Prefeitura de Contagem",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-contagem-mg-retifica-edital-de-concurso-publico",
-        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "269 vagas até R$ 13.305,57 Vários Cargos Médio \/ Técnico \/ Superior",
-        "periodo_inscricao": "Prorrogado até 03\/12\/2026",
-        "situacao": "Fechado",
-        "link_apostila": [],
-        "link_edital": [
-            {
-                "titulo": "EDITAL Nº 01\/2026",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "EDITAL RETIFICADO Nº 01\/2026",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "RETIFICAÇÃO Nº 01",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "RETIFICAÇÃO Nº 02",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "RETIFICAÇÃO Nº 03",
                 "url": "javascript:void(0);"
             }
         ]
@@ -394,7 +426,7 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "154 vagas até R$ 5.215,39 Vários Cargos Médio \/ Superior",
         "periodo_inscricao": "04\/12\/2026",
-        "situacao": "Inscrição não iniciada",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
@@ -403,6 +435,22 @@
             },
             {
                 "titulo": "EDITAL RETIFICADO Nº 152",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "MATO GROSSO",
+        "titulo": "Prefeitura de Barra do Garças",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-com-vagas-na-educacao",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "387 vagas até R$ 5.771,96 Vários Cargos Médio \/ Superior",
+        "periodo_inscricao": "07\/01\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 01\/2026",
                 "url": "javascript:void(0);"
             }
         ]
@@ -476,6 +524,22 @@
         ]
     },
     {
+        "regiao": "ALAGOAS",
+        "titulo": "Prefeitura de São Miguel dos Milagres",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-sao-miguel-dos-milagres-al-abre-concurso-com-232-vagas-e-salarios-de-ate-10-mil",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "232 vagas até R$ 10.000,00 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
+        "periodo_inscricao": "23\/12\/2026",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 01\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
         "regiao": "CEARÁ",
         "titulo": "Prefeitura de Boa Viagem",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-boa-viagem-ce-abre-concurso-publico-com-vagas-para-diversas-areas-de-atuacao",
@@ -493,11 +557,51 @@
     },
     {
         "regiao": "MARANHÃO",
+        "titulo": "Prefeitura de São Mateus do Maranhão",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-sao-mateus-do-maranhao-ma-abre-tres-concursos-publicos-com-diversas-vagas",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "314 vagas até R$ 5.130,65 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
+        "periodo_inscricao": "07\/12\/2026",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 001\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "EDITAL Nº 002\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "EDITAL Nº 003\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "MARANHÃO",
         "titulo": "SEAD - Secretaria de Estado da Administração",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/sead-ma-abre-concurso-publico-com-salarios-de-ate-14950",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "2317 vagas até R$ 14.950,78 Vários Cargos Médio \/ Técnico \/ Superior",
         "periodo_inscricao": "26\/01\/2027 a 29\/01\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 01\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "PERNAMBUCO",
+        "titulo": "Câmara de Petrolina",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "17 vagas até R$ 8.561,42 Analista Legislativo, Procurador, Técnico Legislativo Médio \/ Superior",
+        "periodo_inscricao": "05\/12\/2026",
         "situacao": "Inscrição não iniciada",
         "link_apostila": [],
         "link_edital": [
