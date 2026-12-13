@@ -309,12 +309,16 @@
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/policia-civil-do-estado-do-acre-pcac-e-sead-ac-abrem-concurso-publico-com-salarios-de-ate-19505",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "139 vagas até R$ 19.505,66 Vários Cargos Superior",
-        "periodo_inscricao": "14\/12\/2026",
-        "situacao": "Inscrição não iniciada",
+        "periodo_inscricao": "Prorrogado até 14\/01\/2027",
+        "situacao": "Aberto",
         "link_apostila": [],
         "link_edital": [
             {
                 "titulo": "EDITAL Nº 001",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "EDITAL Nº 002\/2026 SEAD\/PCAC - CRONOGRAMA RETIFICADO (DOE\/AC, EXCERTO)",
                 "url": "javascript:void(0);"
             }
         ]
