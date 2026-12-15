@@ -1,36 +1,24 @@
 [
     {
         "regiao": "NACIONAL",
-        "titulo": "Ministério da Saúde",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/saa-ms-abre-processo-seletivo-com-salarios-de-ate-10354",
+        "titulo": "SAA MS - Subsecretaria de Assuntos Administrativos do Ministério da Saúde",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/ministerio-da-saude-prorroga-inscricoes-para-processo-seletivo-com-300-vagas",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "300 vagas até R$ 10.354,29 Vários Cargos Superior",
-        "periodo_inscricao": "14\/12\/2026",
-        "situacao": "Fechado",
+        "periodo_inscricao": "Prorrogado até 21\/12\/2026",
+        "situacao": "Aberto",
         "link_apostila": [],
         "link_edital": [
             {
                 "titulo": "EDITAL Nº 1",
                 "url": "javascript:void(0);"
-            }
-        ]
-    },
-    {
-        "regiao": "SÃO PAULO",
-        "titulo": "CETESB - Companhia Ambiental do Estado de São Paulo",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/cetesb-sp-abre-concursos-publicos-para-diversos-cargos",
-        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "107 vagas até R$ 8.971,98 Vários Cargos Médio \/ Técnico \/ Superior",
-        "periodo_inscricao": "14\/12\/2026",
-        "situacao": "Fechado",
-        "link_apostila": [],
-        "link_edital": [
+            },
             {
-                "titulo": "EDITAL Nº 01\/2026",
+                "titulo": "1ª RETIFICAÇÃO DO EDITAL Nº 1\/2026",
                 "url": "javascript:void(0);"
             },
             {
-                "titulo": "EDITAL Nº 02\/2026",
+                "titulo": "EDITAL Nº 4\/2026 PRORROGAÇÃO DAS INSCRIÇÕES (DOU DE 14\/12\/2026)",
                 "url": "javascript:void(0);"
             }
         ]
@@ -90,11 +78,19 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "107 vagas até R$ 18.540,71 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
         "periodo_inscricao": "15\/12\/2026",
-        "situacao": "Inscrição não iniciada",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
                 "titulo": "EDITAL DE ABERTURA - CONCURSO PÚBLICO Nº 001\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "RERRATIFICAÇÃO Nº 01 DO CONCURSO PÚBLICO Nº 001\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "RERRATIFICAÇÃO Nº 02 DO CONCURSO PÚBLICO Nº 001\/2026",
                 "url": "javascript:void(0);"
             }
         ]
@@ -162,11 +158,11 @@
     {
         "regiao": "RIO DE JANEIRO",
         "titulo": "Prefeitura de São Gonçalo",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-sao-goncalo-rj-suspende-cronograma-e-vai-prorrogar-inscricoes-de-concursos-para-guarda-municipal",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/sao-goncalo-suspende-cronograma-da-guarda-nivel-ii-psicologo-recebe-inscricoes-ate-15-12",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "101 vagas até R$ 4.535,54 Guarda Municipal Nível II, Guarda Municipal Nível IIIMédio \/ Superior",
+        "resumo": "101 vagas até R$ 4.535,54 Guarda Municipal Médio \/ Superior",
         "periodo_inscricao": "Prorrogado até 15\/12\/2026",
-        "situacao": "Aberto",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
@@ -274,7 +270,7 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "2956 vagas até R$ 4.508,28 Agente Educativo, Auxiliar de Secretaria, Profissional da Educação I (PE-I)Médio \/ Técnico \/ Superior",
         "periodo_inscricao": "Prorrogado até 15\/12\/2026",
-        "situacao": "Aberto",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
