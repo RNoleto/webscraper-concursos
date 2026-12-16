@@ -73,30 +73,6 @@
     },
     {
         "regiao": "SÃO PAULO",
-        "titulo": "Prefeitura da Estância Turística de Guaratinguetá",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-18540",
-        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "107 vagas até R$ 18.540,71 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
-        "periodo_inscricao": "15\/12\/2026",
-        "situacao": "Fechado",
-        "link_apostila": [],
-        "link_edital": [
-            {
-                "titulo": "EDITAL DE ABERTURA - CONCURSO PÚBLICO Nº 001\/2026",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "RERRATIFICAÇÃO Nº 01 DO CONCURSO PÚBLICO Nº 001\/2026",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "RERRATIFICAÇÃO Nº 02 DO CONCURSO PÚBLICO Nº 001\/2026",
-                "url": "javascript:void(0);"
-            }
-        ]
-    },
-    {
-        "regiao": "SÃO PAULO",
         "titulo": "Prefeitura de Campinas",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-campinas-sp-abre-100-vagas-para-guarda-municipal-de-3-classe",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
@@ -158,11 +134,11 @@
     {
         "regiao": "RIO DE JANEIRO",
         "titulo": "Prefeitura de São Gonçalo",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/sao-goncalo-suspende-cronograma-da-guarda-nivel-ii-psicologo-recebe-inscricoes-ate-15-12",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/sao-goncalo-recebe-inscricoes-para-guarda-nivel-ii-ate-23-12",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "101 vagas até R$ 4.535,54 Guarda Municipal Médio \/ Superior",
-        "periodo_inscricao": "Prorrogado até 15\/12\/2026",
-        "situacao": "Fechado",
+        "periodo_inscricao": "Prorrogado até 23\/12\/2026",
+        "situacao": "Aberto",
         "link_apostila": [],
         "link_edital": [
             {
@@ -264,26 +240,6 @@
         ]
     },
     {
-        "regiao": "GOIÁS",
-        "titulo": "Prefeitura de Aparecida de Goiânia",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-aparecida-de-goiania-go-abre-concurso-publico-com-vagas-na-area-da-educacao",
-        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "2956 vagas até R$ 4.508,28 Agente Educativo, Auxiliar de Secretaria, Profissional da Educação I (PE-I)Médio \/ Técnico \/ Superior",
-        "periodo_inscricao": "Prorrogado até 15\/12\/2026",
-        "situacao": "Fechado",
-        "link_apostila": [],
-        "link_edital": [
-            {
-                "titulo": "EDITAL DE ABERTURA Nº 01\/2026",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "EDITAL COMPLEMENTAR Nº 2 - REFERENTE AO EDITAL Nº 01\/2026",
-                "url": "javascript:void(0);"
-            }
-        ]
-    },
-    {
         "regiao": "MATO GROSSO",
         "titulo": "Prefeitura de Barra do Garças",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-com-vagas-na-educacao",
@@ -315,6 +271,10 @@
             },
             {
                 "titulo": "EDITAL Nº 002\/2026 SEAD\/PCAC - CRONOGRAMA RETIFICADO (DOE\/AC, EXCERTO)",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "EDITAL Nº 003 SEAD\/PCAC - RETIFICAÇÃO (DOE\/AC, EXCERTO)",
                 "url": "javascript:void(0);"
             }
         ]
@@ -358,7 +318,7 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "1.315 vagas até R$ 13.560,00 Agente de Polícia, Delegado de Polícia, Escrivão de Polícia Superior",
         "periodo_inscricao": "16\/12\/2026",
-        "situacao": "Inscrição não iniciada",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
