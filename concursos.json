@@ -122,7 +122,7 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "190 vagas até R$ 12.070,00 Vários Cargos Superior",
         "periodo_inscricao": "17\/12\/2026",
-        "situacao": "Inscrição não iniciada",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
@@ -229,7 +229,7 @@
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-santa-luzia-mg-abre-concurso-publico-com-salarios-de-ate-8628",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "454 vagas até R$ 8.628,87 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
-        "periodo_inscricao": "26\/01\/2027 a 15\/01\/2027",
+        "periodo_inscricao": "15\/01\/2027",
         "situacao": "Inscrição não iniciada",
         "link_apostila": [],
         "link_edital": [
@@ -307,30 +307,6 @@
         "link_edital": [
             {
                 "titulo": "EDITAL Nº 01\/2026",
-                "url": "javascript:void(0);"
-            }
-        ]
-    },
-    {
-        "regiao": "PERNAMBUCO",
-        "titulo": "PC - Polícia Civil",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/secretaria-de-defesa-social-e-de-administracao-pe-retificam-concurso-para-a-policia-civil",
-        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "1.315 vagas até R$ 13.560,00 Agente de Polícia, Delegado de Polícia, Escrivão de Polícia Superior",
-        "periodo_inscricao": "16\/12\/2026",
-        "situacao": "Fechado",
-        "link_apostila": [],
-        "link_edital": [
-            {
-                "titulo": "EDITAL - SAD\/SDS PE",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "RETIFICAÇÃO DO EDITAL - SAD\/SDS PE",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "EDITAL RETIFICADO - SAD\/SDS PE",
                 "url": "javascript:void(0);"
             }
         ]
