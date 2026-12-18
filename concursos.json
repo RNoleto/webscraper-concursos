@@ -117,16 +117,80 @@
     },
     {
         "regiao": "SÃO PAULO",
-        "titulo": "SP-Águas - Agência de Águas do Estado de São Paulo",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070",
+        "titulo": "Prefeitura do Município de Osasco",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-osasco-sp-abre-concurso-com-107-vagas-e-salarios-de-ate-8856",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "190 vagas até R$ 12.070,00 Vários Cargos Superior",
-        "periodo_inscricao": "17\/12\/2026",
-        "situacao": "Fechado",
+        "resumo": "107 vagas até R$ 8.856,70 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
+        "periodo_inscricao": "18\/01\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL DE CONCURSO PÚBLICO Nº 003\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "SÃO PAULO",
+        "titulo": "Seduc - Secretaria da Educação do Estado de São Paulo",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/seduc-sp-concurso-publico-oferece-5000-vagas-para-professores-de-ensino-fundamental-e-medio",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "5000 vagas até R$ 5.565,00 Professor de Ensino Fundamental e Médio Superior",
+        "periodo_inscricao": "15\/02\/2027",
+        "situacao": "Inscrição não iniciada",
         "link_apostila": [],
         "link_edital": [
             {
                 "titulo": "EDITAL Nº 01\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "RETIFICAÇÃO Nº 01 DO EDITAL DE ABERTURA DE INSCRIÇÕES Nº 01\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "EDITAL DE ABERTURA DE INSCRIÇÕES Nº 01\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "SÃO PAULO",
+        "titulo": "SP-Águas - Agência de Águas do Estado de São Paulo",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "190 vagas até R$ 12.070,00 Vários Cargos Superior",
+        "periodo_inscricao": "Prorrogado até 21\/12\/2026",
+        "situacao": "Aberto",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 01\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "1ª RETIFICAÇÃO DO EDITAL DE ABERTURA",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "RIO DE JANEIRO",
+        "titulo": "Prefeitura de Angra dos Reis",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-angra-dos-reis-rj-abre-concurso-para-guarda-civil-municipal-com-450-vagas-totalizadas",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "200 vagas até R$ 3.872,27 Guarda Civil Municipal Ensino Médio",
+        "periodo_inscricao": "21\/12\/2026",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 01\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "RETIFICAÇÃO Nº 01 AO EDITAL Nº 01\/2026",
                 "url": "javascript:void(0);"
             }
         ]
@@ -240,6 +304,22 @@
         ]
     },
     {
+        "regiao": "GOIÁS",
+        "titulo": "Prefeitura de Corumbaíba",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-corumbaiba-go-abre-concurso-publico-com-838-vagas-no-total",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "209 vagas até R$ 11.912,14 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
+        "periodo_inscricao": "04\/01\/2027 a 26\/01\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL DE CONCURSO PÚBLICO Nº 01\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
         "regiao": "MATO GROSSO",
         "titulo": "Prefeitura de Barra do Garças",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-barra-do-garcas-mt-abre-concurso-publico-com-vagas-na-educacao",
@@ -307,6 +387,22 @@
         "link_edital": [
             {
                 "titulo": "EDITAL Nº 01\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "PERNAMBUCO",
+        "titulo": "CRC - Conselho Regional de Contabilidade de Pernambuco",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/crc-pe-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior-em-recife",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "4 vagas até R$ 4.908,39 Vários Cargos Médio \/ Superior",
+        "periodo_inscricao": "19\/01\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 1",
                 "url": "javascript:void(0);"
             }
         ]
