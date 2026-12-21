@@ -6,7 +6,7 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "300 vagas até R$ 10.354,29 Vários Cargos Superior",
         "periodo_inscricao": "Prorrogado até 21\/12\/2026",
-        "situacao": "Aberto",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
@@ -46,7 +46,7 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "33 vagas até R$ 25.000,00 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
         "periodo_inscricao": "21\/12\/2026",
-        "situacao": "Inscrição não iniciada",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
@@ -162,7 +162,7 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "190 vagas até R$ 12.070,00 Vários Cargos Superior",
         "periodo_inscricao": "Prorrogado até 21\/12\/2026",
-        "situacao": "Aberto",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
@@ -182,7 +182,7 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "200 vagas até R$ 3.872,27 Guarda Civil Municipal Ensino Médio",
         "periodo_inscricao": "21\/12\/2026",
-        "situacao": "Inscrição não iniciada",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
@@ -248,22 +248,6 @@
         ]
     },
     {
-        "regiao": "RIO DE JANEIRO",
-        "titulo": "Prefeitura de São João de Meriti",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-sao-joao-de-meriti-rj-abre-concurso-publico-para-professores",
-        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "649 vagas até R$ 3.078,38 Professor I, Professor II, Professor II - Mediador Médio \/ Superior",
-        "periodo_inscricao": "20\/12\/2026",
-        "situacao": "Fechado",
-        "link_apostila": [],
-        "link_edital": [
-            {
-                "titulo": "EDITAL NO 01\/2026",
-                "url": "javascript:void(0);"
-            }
-        ]
-    },
-    {
         "regiao": "MINAS GERAIS",
         "titulo": "Hospital Municipal Dr. Gil Alves",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/hospital-municipal-dr-gil-alves-mg-abre-concurso-com-salarios-de-ate-7950",
@@ -285,12 +269,16 @@
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-20128",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "100 vagas até R$ 20.128,27 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
-        "periodo_inscricao": "26\/01\/2027 a 19\/01\/2027",
+        "periodo_inscricao": "26\/01\/2027 a 27\/01\/2027",
         "situacao": "Inscrição não iniciada",
         "link_apostila": [],
         "link_edital": [
             {
                 "titulo": "EDITAL DE CONCURSO PÚBLICO Nº 01\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "RETIFICAÇÃO Nº 01 - CRONOGRAMA DIVULGADO PELO IBDO",
                 "url": "javascript:void(0);"
             }
         ]
@@ -307,6 +295,18 @@
         "link_edital": [
             {
                 "titulo": "EDITAL 01\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "EDITAL Nº 01\/2026 CONSOLIDADO ATÉ A 2ª RETIFICAÇÃO",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "3ª RETIFICAÇÃO AO EDITAL Nº 01\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "ANEXO I - ESPECIFICAÇÃO DOS CARGOS APÓS A 3ª RETIFICAÇÃO",
                 "url": "javascript:void(0);"
             }
         ]
