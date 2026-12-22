@@ -1,24 +1,16 @@
 [
     {
         "regiao": "NACIONAL",
-        "titulo": "SAA MS - Subsecretaria de Assuntos Administrativos do Ministério da Saúde",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/ministerio-da-saude-prorroga-inscricoes-para-processo-seletivo-com-300-vagas",
+        "titulo": "RFB - Secretaria Especial da Receita Federal do Brasil",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "300 vagas até R$ 10.354,29 Vários Cargos Superior",
-        "periodo_inscricao": "Prorrogado até 21\/12\/2026",
-        "situacao": "Fechado",
+        "resumo": "146 vagas até R$ 22.921,71 Auditor-Fiscal da Receita Federal do Brasil, Analista-Tributário da Receita Federal do Brasil Superior",
+        "periodo_inscricao": "04\/02\/2027",
+        "situacao": "Inscrição não iniciada",
         "link_apostila": [],
         "link_edital": [
             {
-                "titulo": "EDITAL Nº 1",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "1ª RETIFICAÇÃO DO EDITAL Nº 1\/2026",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "EDITAL Nº 4\/2026 PRORROGAÇÃO DAS INSCRIÇÕES (DOU DE 14\/12\/2026)",
+                "titulo": "EDITAL Nº 1\/2026",
                 "url": "javascript:void(0);"
             }
         ]
@@ -35,22 +27,6 @@
         "link_edital": [
             {
                 "titulo": "EDITAL Nº 1",
-                "url": "javascript:void(0);"
-            }
-        ]
-    },
-    {
-        "regiao": "SÃO PAULO",
-        "titulo": "Município da Estância Balneária de Praia Grande",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-praia-grande-sp-abre-concurso-publico-para-diversos-cargos",
-        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "33 vagas até R$ 25.000,00 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
-        "periodo_inscricao": "21\/12\/2026",
-        "situacao": "Fechado",
-        "link_apostila": [],
-        "link_edital": [
-            {
-                "titulo": "EDITAL DE ABERTURA DE CONCURSO P\/BLICO Nº 004\/2026",
                 "url": "javascript:void(0);"
             }
         ]
@@ -151,46 +127,6 @@
             },
             {
                 "titulo": "EDITAL DE ABERTURA DE INSCRIÇÕES Nº 01\/2026",
-                "url": "javascript:void(0);"
-            }
-        ]
-    },
-    {
-        "regiao": "SÃO PAULO",
-        "titulo": "SP-Águas - Agência de Águas do Estado de São Paulo",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/sp-aguas-sp-abre-concurso-publico-com-salarios-de-ate-12070",
-        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "190 vagas até R$ 12.070,00 Vários Cargos Superior",
-        "periodo_inscricao": "Prorrogado até 21\/12\/2026",
-        "situacao": "Fechado",
-        "link_apostila": [],
-        "link_edital": [
-            {
-                "titulo": "EDITAL Nº 01\/2026",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "1ª RETIFICAÇÃO DO EDITAL DE ABERTURA",
-                "url": "javascript:void(0);"
-            }
-        ]
-    },
-    {
-        "regiao": "RIO DE JANEIRO",
-        "titulo": "Prefeitura de Angra dos Reis",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-angra-dos-reis-rj-abre-concurso-para-guarda-civil-municipal-com-450-vagas-totalizadas",
-        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "200 vagas até R$ 3.872,27 Guarda Civil Municipal Ensino Médio",
-        "periodo_inscricao": "21\/12\/2026",
-        "situacao": "Fechado",
-        "link_apostila": [],
-        "link_edital": [
-            {
-                "titulo": "EDITAL Nº 01\/2026",
-                "url": "javascript:void(0);"
-            },
-            {
-                "titulo": "RETIFICAÇÃO Nº 01 AO EDITAL Nº 01\/2026",
                 "url": "javascript:void(0);"
             }
         ]
