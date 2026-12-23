@@ -138,7 +138,7 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "101 vagas até R$ 4.535,54 Guarda Municipal Médio \/ Superior",
         "periodo_inscricao": "Prorrogado até 23\/12\/2026",
-        "situacao": "Aberto",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
@@ -322,15 +322,19 @@
     {
         "regiao": "ALAGOAS",
         "titulo": "Prefeitura de São Miguel dos Milagres",
-        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-sao-miguel-dos-milagres-al-abre-concurso-com-232-vagas-e-salarios-de-ate-10-mil",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-sao-miguel-dos-milagres-al-retifica-concurso-publico-para-diversos-cargos",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
-        "resumo": "232 vagas até R$ 10.000,00 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
+        "resumo": "231 vagas até R$ 10.000,00 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
         "periodo_inscricao": "23\/12\/2026",
-        "situacao": "Inscrição não iniciada",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
                 "titulo": "EDITAL Nº 01\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "EDITAL Nº 01\/2026 - RETIFICADO EM 21\/12\/2026",
                 "url": "javascript:void(0);"
             }
         ]
