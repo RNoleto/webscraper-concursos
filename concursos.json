@@ -1,6 +1,54 @@
 [
     {
         "regiao": "NACIONAL",
+        "titulo": "ANPD - Agência Nacional de Proteção de Dados",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "50 vagas até R$ 17.726,42 Especialista em Regulação de Proteção de Dados Superior",
+        "periodo_inscricao": "25\/01\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 1",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "NACIONAL",
+        "titulo": "BCB - Banco Central do Brasil",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-sp",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "100 vagas até R$ 20.000,00 Auditor Superior",
+        "periodo_inscricao": "04\/01\/2027 a 04\/02\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 1\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "NACIONAL",
+        "titulo": "BCB - Banco Central do Brasil",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "50 vagas até R$ 8.300,00 Técnico do Banco Central do Brasil Ensino Médio",
+        "periodo_inscricao": "04\/01\/2027 a 04\/02\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 2\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "NACIONAL",
         "titulo": "RFB - Secretaria Especial da Receita Federal do Brasil",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
@@ -43,6 +91,22 @@
         "link_edital": [
             {
                 "titulo": "EDITAL DE CONCURSO PÚBLICO Nº DP-4\/321\/26",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "SÃO PAULO",
+        "titulo": "Prefeitura da Estância Turística de Itu",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-18847",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "94 vagas até R$ 18.847,36 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
+        "periodo_inscricao": "15\/02\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL DE CONCURSO PÚBLICO Nº 002\/2026",
                 "url": "javascript:void(0);"
             }
         ]
@@ -138,11 +202,19 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "183 vagas até R$ 7.950,00 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
         "periodo_inscricao": "28\/12\/2026",
-        "situacao": "Inscrição não iniciada",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
                 "titulo": "EDITAL 01\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "1ª RETIFICAÇÃO DO EDITAL 01\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "2ª RETIFICAÇÃO DO EDITAL 01\/2026",
                 "url": "javascript:void(0);"
             }
         ]
@@ -153,7 +225,7 @@
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-20128",
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "100 vagas até R$ 20.128,27 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
-        "periodo_inscricao": "26\/01\/2027 a 27\/01\/2027",
+        "periodo_inscricao": "27\/01\/2027",
         "situacao": "Inscrição não iniciada",
         "link_apostila": [],
         "link_edital": [
@@ -258,7 +330,7 @@
         "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
         "resumo": "60 vagas + 67 vagas CR até R$ 2.076,40 Guarda Municipal Ensino Médio",
         "periodo_inscricao": "28\/12\/2026",
-        "situacao": "Inscrição não iniciada",
+        "situacao": "Fechado",
         "link_apostila": [],
         "link_edital": [
             {
