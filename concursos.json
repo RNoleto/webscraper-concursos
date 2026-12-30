@@ -10,7 +10,7 @@
         "link_apostila": [],
         "link_edital": [
             {
-                "titulo": "EDITAL Nº 1",
+                "titulo": "EDITAL Nº 1 - ANPD, DE 18 DE DEZEMBRO DE 2026",
                 "url": "javascript:void(0);"
             }
         ]
@@ -26,7 +26,7 @@
         "link_apostila": [],
         "link_edital": [
             {
-                "titulo": "EDITAL Nº 1\/2026",
+                "titulo": "EDITAL Nº 01\/2026",
                 "url": "javascript:void(0);"
             }
         ]
@@ -42,7 +42,7 @@
         "link_apostila": [],
         "link_edital": [
             {
-                "titulo": "EDITAL Nº 2\/2026",
+                "titulo": "EDITAL Nº 02\/2026",
                 "url": "javascript:void(0);"
             }
         ]
@@ -196,6 +196,38 @@
         ]
     },
     {
+        "regiao": "RIO DE JANEIRO",
+        "titulo": "IFFluminense - Instituto Federal de Educação, Ciência e Tecnologia Fluminense",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/iffluminense-rj-abre-concurso-com-40-vagas-para-professores-de-nivel-superior",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "40 vagas até R$ 13.753,96 Professor Superior",
+        "periodo_inscricao": "18\/01\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 52\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "MINAS GERAIS",
+        "titulo": "Prefeitura de Extrema",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-extrema-mg-abre-concurso-publico-com-474-vagas-e-salarios-de-ate-32-mil",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "474 vagas até R$ 32.414,75 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
+        "periodo_inscricao": "10\/02\/2027 a 11\/03\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 1",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
         "regiao": "MINAS GERAIS",
         "titulo": "Prefeitura de Paraguaçu",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-paraguacu-mg-abre-concurso-publico-com-salarios-de-ate-20128",
@@ -244,6 +276,78 @@
         ]
     },
     {
+        "regiao": "ESPÍRITO SANTO",
+        "titulo": "Prefeitura de Santa Teresa",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-santa-teresa-es-abre-concurso-com-356-vagas-em-diversas-areas",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "356 vagas até R$ 7.280,00 Vários Cargos Fundamental \/ Médio \/ Técnico \/ Superior",
+        "periodo_inscricao": "14\/01\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 1\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "RETIFICAÇÃO I AO EDITAL Nº 1\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "SANTA CATARINA",
+        "titulo": "Prefeitura de Balneário Camboriú",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-balneario-camboriu-sc-abre-concurso-com-90-vagas-para-guarda-municipal",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "90 vagas até R$ 3.768,23 Guarda Municipal Ensino Médio",
+        "periodo_inscricao": "05\/01\/2027 a 03\/02\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 001\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "DISTRITO FEDERAL",
+        "titulo": "CONFEF - Conselho Federal de Educação Física",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "32 vagas até R$ 9.350,00 Vários Cargos Médio \/ Superior",
+        "periodo_inscricao": "11\/01\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 1",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "EDITAL Nº 2, DE 22\/12\/2026 - RETIFICAÇÃO DO EDITAL Nº 1\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "DISTRITO FEDERAL",
+        "titulo": "SES\/DF - Secretaria de Estado de Saúde do Distrito Federal",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/ses-df-abre-concurso-com-322-vagas-imediatas-para-especialistas-em-saude",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "322 vagas até R$ 4.191,37 Especialista em Saúde Superior",
+        "periodo_inscricao": "17\/02\/2027 a 09\/03\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 1",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
         "regiao": "GOIÁS",
         "titulo": "Prefeitura de Corumbaíba",
         "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-corumbaiba-go-abre-concurso-publico-com-838-vagas-no-total",
@@ -271,6 +375,22 @@
         "link_edital": [
             {
                 "titulo": "EDITAL Nº 01\/2026",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "MATO GROSSO",
+        "titulo": "TRT-23 - Tribunal Regional do Trabalho da 23ª Região",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/trt-23-mt-abre-concurso-para-cadastro-reserva-de-analistas-e-tecnicos-judiciarios",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "Vagas até R$ 16.040,88 Analista Judiciário, Técnico Judiciário Superior",
+        "periodo_inscricao": "11\/01\/2027 a 12\/02\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL Nº 1\/2026",
                 "url": "javascript:void(0);"
             }
         ]
@@ -311,6 +431,26 @@
         "link_edital": [
             {
                 "titulo": "EDITAL Nº 1",
+                "url": "javascript:void(0);"
+            }
+        ]
+    },
+    {
+        "regiao": "RIO GRANDE DO NORTE",
+        "titulo": "Prefeitura de Extremoz",
+        "link": "https:\/\/www.pciconcursos.com.br\/noticias\/prefeitura-de-extremoz-rn-abre-concurso-publico-com-474-vagas-de-nivel-superior",
+        "imagem": "data:image\/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAADUlEQVQImWP4\/\/8\/AwAI\/AL+hc2rNAAAAABJRU5ErkJggg==",
+        "resumo": "474 vagas até R$ 5.130,63 Vários Cargos Superior",
+        "periodo_inscricao": "08\/01\/2027",
+        "situacao": "Inscrição não iniciada",
+        "link_apostila": [],
+        "link_edital": [
+            {
+                "titulo": "EDITAL DE ABERTURA Nº 001\/2026",
+                "url": "javascript:void(0);"
+            },
+            {
+                "titulo": "RETIFICAÇÃO Nº 01 DO EDITAL Nº 001\/2026",
                 "url": "javascript:void(0);"
             }
         ]
